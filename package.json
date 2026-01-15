@@ -1,0 +1,19 @@
+{
+  "name": "com.api-automation-task-ttech",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "BerkerOguz",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.8"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.2.0",
+    "@testcontainers/postgresql": "^11.11.0",
+    "pg": "^8.16.3"
+  }
+}
